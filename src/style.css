@@ -1,5 +1,48 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
-    background: white;
+    background: rgb(16, 176, 5);
 }
+
+.card {
+  width: 250px;
+  height: 350px;
+  background: white;
+  border-radius: 15px;
+  margin: 30px auto;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 70px;
+}
+
+
+.corner {
+  position: absolute;
+  font-size: 50px;
+}
+
+
+.top {
+  top: 10px;
+  left: 10px;
+}
+
+
+.bottom {
+  bottom: 10px;
+  right: 10px;
+  transform: rotate(180deg);
+}
+
+
+.red .corner {
+  color: red;
+}
+
+.corner{
+  color: black;
+}
+
